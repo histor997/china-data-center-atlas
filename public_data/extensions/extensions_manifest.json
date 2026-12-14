@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0-provisional",
+  "files": [
+    "concerns.json",
+    "contested_evidence.json",
+    "society_articles.json",
+    "source_survival.json"
+  ]
+}

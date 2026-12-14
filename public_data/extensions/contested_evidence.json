@@ -1,0 +1,266 @@
+[
+  {
+    "id": "WP10:AC:C01:CASE-INDUSTRY",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-12",
+      "WP10:AC:C01:DOC-13",
+      "WP10:AC:C01:DOC-15",
+      "WP10:AC:C01:DOC-14"
+    ],
+    "title": "机柜需求、上架率与算力利用率",
+    "background": "几篇行业报道从中卫、庆阳、贵安和未具名案例观察不同环节，材料覆盖的项目和调查时期各异。",
+    "reported_concerns": "媒体访谈涉及回收期、设备更新和利用率。未具名访谈保留匿名及原有地理范围。",
+    "institutional_responses": "现有资料未收录与这些采访相对应的独立审计、监管处置或统一利用率报表。",
+    "evidence_comparison": "上架率与已上架设备的实际使用率分母不同。特定订单与仍处谈判的订单也应分别理解。不同样本不能外推全地区闲置程度。",
+    "source_history": "2025年的匿名案例与2026年行业调研保留各自出处和期间。新闻报道仅作为具名文献的观察与受访陈述。",
+    "unresolved": "风险不等于实际破产或停工；不是算力卡时利用率；未取得原始台账；不能归属任何集群；非审计；全国定性调研不验证匿名设施；不能推断全国平均利用率",
+    "statements": [
+      {
+        "speaker": "受访中卫庆阳产业链人士",
+        "statement": "指出机房租赁利润、回收期与升级改造压力。",
+        "scope": "中卫；庆阳",
+        "period": "2026-09",
+        "boundary": "风险不等于实际破产或停工；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-17",
+        "evidence_type": "interview_and_forecast",
+        "locator": "第65–71行",
+        "document_id": "WP10:AC:C01:DOC-12"
+      },
+      {
+        "speaker": "科创板日报采访",
+        "statement": "报道称国家电投贵安数据中心上架率约40%–50%，对外订单处谈判。",
+        "scope": "单一贵安设施",
+        "period": "2026-11",
+        "boundary": "不是算力卡时利用率；未取得原始台账；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-18",
+        "evidence_type": "media_reporting",
+        "locator": "正文及检索摘要",
+        "document_id": "WP10:AC:C01:DOC-13"
+      },
+      {
+        "speaker": "匿名业内知情人",
+        "statement": "称某西部智算中心上架率不足50%，已上架服务器实际利用率不足30%。",
+        "scope": "未具名设施",
+        "period": "2025报道时点",
+        "boundary": "不能归属任何集群；非审计；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-19",
+        "evidence_type": "anonymous_statement",
+        "locator": "第38行",
+        "document_id": "WP10:AC:C01:DOC-15"
+      },
+      {
+        "speaker": "证券时报记者",
+        "statement": "多方调研发现不同代际和类型资源存在供需分化。",
+        "scope": "全国行业样本",
+        "period": "2026-09",
+        "boundary": "全国定性调研不验证匿名设施；不能推断全国平均利用率；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "qualifies；陈述ID：WP10:AC:C01:CL-20；关联：WP10:AC:C01:CL-19",
+        "evidence_type": "media_reporting",
+        "locator": "第59行",
+        "document_id": "WP10:AC:C01:DOC-14"
+      }
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:CASE-WATER",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-02",
+      "WP10:AC:C01:DOC-10",
+      "WP10:AC:C01:DOC-03",
+      "WP10:AC:C01:DOC-05",
+      "WP10:AC:C01:DOC-06",
+      "WP10:AC:C01:DOC-07",
+      "WP10:AC:C01:DOC-08",
+      "WP10:AC:C01:DOC-04",
+      "WP10:AC:C01:DOC-09",
+      "WP10:AC:C01:DOC-01"
+    ],
+    "title": "乌兰察布用水报道与供水口径",
+    "background": "公开讨论始于2026年夏季。6月底的89对应签约项目这个已见的统计口径，传播中同时出现入驻表述。",
+    "reported_concerns": "博客摘录提出严重干旱时可能发生分配竞争。原文上下文未恢复，也未取得这一情景下的已确认损害记录。",
+    "institutional_responses": "10月两家媒体报道了当地机构和企业对再生水、2025年用水及冷却方式的陈述。11月报道另外记录未来项目需求及调水安排。",
+    "evidence_comparison": "同一部门和发言人经不同媒体重复刊载，不构成独立计量。历史实际用水、企业水效与签约项目估算需要分别核对范围、期间和分母。",
+    "source_history": "档案保存连接原始入口、博客片段、通讯所述删稿及后续独立编辑报道。原始入口在记录的检查时不可访问，删除、日期与原因缺直接证据。",
+    "unresolved": "入驻与签约不等价；无原文核对；未提供实际投产数量；同一行政数据可能多次传播；不是发生过的关井或投诉；原文上下文不全；仅支持风险背景，非实测居民受损；资源量统计年份待核；单基地陈述；非全市或极端旱情供水证明；分母、取水类别及项目边界未见原表；未取得原始统计表、用水类别、旱季峰值和反事实分配；聚合方法及分母未见原表；规则存在不自动证明每个设施合规；未核条例原条文；供给能力非消费量；万吨原单位保留；工程未确认完成；同一企业发言人，不算独立复核；同一部门同一陈述主体；不作独立测量；未来需求与2025实际用水不可作差；未取得测算明细；水指标与年产生量不同；不可将规划引水当已实际供水；条件分析非当地全部设施的实证核查；未见删除通知或原因；不可推断审查主体",
+    "statements": [
+      {
+        "speaker": "联合早报转述着陆",
+        "statement": "报道称截至6月底有89个数据中心入驻。",
+        "scope": "乌兰察布；入驻措辞",
+        "period": "2026-06",
+        "boundary": "入驻与签约不等价；无原文核对；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-01",
+        "evidence_type": "media_reporting",
+        "locator": "第75行",
+        "document_id": "WP10:AC:C01:DOC-02"
+      },
+      {
+        "speaker": "乌兰察布市大数据管理局（媒体转述）",
+        "statement": "截至6月底签约数据中心项目89个。",
+        "scope": "全市签约项目",
+        "period": "2026-06",
+        "boundary": "未提供实际投产数量；同一行政数据可能多次传播；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "qualifies；陈述ID：WP10:AC:C01:CL-02；关联：WP10:AC:C01:CL-01",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第47行",
+        "document_id": "WP10:AC:C01:DOC-10"
+      },
+      {
+        "speaker": "着陆文章（博客摘录）",
+        "statement": "设想严重旱情时算力供水与牧民节水关井之间可能产生分配矛盾。",
+        "scope": "未来旱情；非具名设施",
+        "period": "未来假设",
+        "boundary": "不是发生过的关井或投诉；原文上下文不全；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-03",
+        "evidence_type": "scenario_or_concern",
+        "locator": "第248–250行",
+        "document_id": "WP10:AC:C01:DOC-03"
+      },
+      {
+        "speaker": "格隆汇转述星岛日报",
+        "statement": "报道全市人均水资源484立方米，且旱情可能产生供水竞争。",
+        "scope": "全市人均资源；非行业用水",
+        "period": "未明确",
+        "boundary": "仅支持风险背景，非实测居民受损；资源量统计年份待核；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "supports；陈述ID：WP10:AC:C01:CL-04；关联：WP10:AC:C01:CL-03",
+        "evidence_type": "secondary_reporting",
+        "locator": "第16行",
+        "document_id": "WP10:AC:C01:DOC-05"
+      },
+      {
+        "speaker": "世纪互联乌兰察布基地技术负责人",
+        "statement": "称已建机房喷淋使用再生水，主要依靠自然冷源。",
+        "scope": "世纪互联乌兰察布基地冷却侧",
+        "period": "报道时点",
+        "boundary": "单基地陈述；非全市或极端旱情供水证明；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "responds_to；陈述ID：WP10:AC:C01:CL-05；关联：WP10:AC:C01:CL-03",
+        "evidence_type": "corporate_statement_via_media",
+        "locator": "第199行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "新华社转述世纪互联数据",
+        "statement": "2025年世纪互联实际投运项目WUE为0.099升/千瓦时。",
+        "scope": "世纪互联实际投运项目；地理边界未完全明确",
+        "period": "2025",
+        "boundary": "分母、取水类别及项目边界未见原表；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "qualifies；陈述ID：WP10:AC:C01:CL-06；关联：WP10:AC:C01:CL-05",
+        "evidence_type": "corporate_metric_via_media",
+        "locator": "第199行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "乌兰察布市水利局（新华社转述）",
+        "statement": "2025年全市大数据企业实际用水154.22万立方米，占全市总用水0.33%。",
+        "scope": "全市大数据企业；实际用水",
+        "period": "2025",
+        "boundary": "未取得原始统计表、用水类别、旱季峰值和反事实分配；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "responds_to；陈述ID：WP10:AC:C01:CL-07；关联：WP10:AC:C01:CL-03",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第202行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "乌兰察布市水利局（新华社转述）",
+        "statement": "全市实际运行平均WUE 0.4升/千瓦时。",
+        "scope": "全市实际运行；平均值",
+        "period": "报道语境2025",
+        "boundary": "聚合方法及分母未见原表；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "different_scope；陈述ID：WP10:AC:C01:CL-08；关联：WP10:AC:C01:CL-06",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第202行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "乌兰察布市水利局（新华社转述）",
+        "statement": "据自治区地下水保护管理条例，算力项目生产冷却不得取用地下水。",
+        "scope": "算力项目生产冷却",
+        "period": "报道时点",
+        "boundary": "规则存在不自动证明每个设施合规；未核条例原条文；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "responds_to；陈述ID：WP10:AC:C01:CL-09；关联：WP10:AC:C01:CL-03",
+        "evidence_type": "reported_regulatory_requirement",
+        "locator": "第202行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "乌兰察布市水利局副局长",
+        "statement": "称全市年产生中水约7200万吨，剩余可调配约3000万吨，另有引调水工程推进。",
+        "scope": "全市中水产生和可调配估计",
+        "period": "报道时点",
+        "boundary": "供给能力非消费量；万吨原单位保留；工程未确认完成；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "different_scope；陈述ID：WP10:AC:C01:CL-10；关联：WP10:AC:C01:CL-07",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第206行",
+        "document_id": "WP10:AC:C01:DOC-06"
+      },
+      {
+        "speaker": "世纪互联乌兰察布基地技术负责人",
+        "statement": "称制冷使用中水，并认为不涉及饮用、灌溉及畜牧用水。",
+        "scope": "该基地冷却",
+        "period": "报道时点",
+        "boundary": "同一企业发言人，不算独立复核；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "supports；陈述ID：WP10:AC:C01:CL-11；关联：WP10:AC:C01:CL-05",
+        "evidence_type": "corporate_statement_via_media",
+        "locator": "第138行",
+        "document_id": "WP10:AC:C01:DOC-07"
+      },
+      {
+        "speaker": "乌兰察布市水利局副局长",
+        "statement": "重复全市中水年产生量约7200万吨、可调配约3000万吨的表述。",
+        "scope": "全市中水",
+        "period": "报道时点",
+        "boundary": "同一部门同一陈述主体；不作独立测量；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "supports；陈述ID：WP10:AC:C01:CL-12；关联：WP10:AC:C01:CL-10",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第139行",
+        "document_id": "WP10:AC:C01:DOC-07"
+      },
+      {
+        "speaker": "乌兰察布市长（中国环境报转述）",
+        "statement": "11月14日称109个签约算力中心项目总需水6570万立方米，拟来自中水与地表水。",
+        "scope": "全市109个签约项目",
+        "period": "未来需求；期间未明",
+        "boundary": "未来需求与2025实际用水不可作差；未取得测算明细；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "different_scope；陈述ID：WP10:AC:C01:CL-13；关联：WP10:AC:C01:CL-07",
+        "evidence_type": "forecast_or_planning_statement",
+        "locator": "第23行",
+        "document_id": "WP10:AC:C01:DOC-08"
+      },
+      {
+        "speaker": "乌兰察布市长（中国环境报转述）",
+        "statement": "称全市水指标8500多万立方米，其中可用中水2000多万、海河流域地表水结余6000多万正引入城区。",
+        "scope": "全市供水指标；包含在建引水",
+        "period": "2026-11-14",
+        "boundary": "水指标与年产生量不同；不可将规划引水当已实际供水；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "different_scope；陈述ID：WP10:AC:C01:CL-14；关联：WP10:AC:C01:CL-10",
+        "evidence_type": "administrative_statement_via_media",
+        "locator": "第23行",
+        "document_id": "WP10:AC:C01:DOC-08"
+      },
+      {
+        "speaker": "赛迪研究院专家",
+        "statement": "认为不挤占居民原生淡水以再生水富余配额、管网、调蓄及区域论证等条件为前提。",
+        "scope": "区域供给机制",
+        "period": "报道时点",
+        "boundary": "条件分析非当地全部设施的实证核查；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "qualifies；陈述ID：WP10:AC:C01:CL-15；关联：WP10:AC:C01:CL-11",
+        "evidence_type": "expert_interpretation",
+        "locator": "第24行",
+        "document_id": "WP10:AC:C01:DOC-08"
+      },
+      {
+        "speaker": "公开通讯作者",
+        "statement": "称文章广泛传播后被删除，未找到镜像。",
+        "scope": "目标文章",
+        "period": "2026-08后；具体日期未核",
+        "boundary": "未见删除通知或原因；不可推断审查主体；核验状态：attribution_verified_not_underlying_fact",
+        "relationship": "unresolved；陈述ID：WP10:AC:C01:CL-16",
+        "evidence_type": "removal_report",
+        "locator": "第55行",
+        "document_id": "WP10:AC:C01:DOC-04"
+      }
+    ]
+  }
+]

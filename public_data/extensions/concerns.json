@@ -1,0 +1,173 @@
+[
+  {
+    "id": "WP10:AC:C02:CONCERN:001",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:001"
+    ],
+    "title": "中国电信“两亚”国际数据中心项目",
+    "region": "云南 / 昆明",
+    "year": "2024",
+    "category": "施工噪声;振动;房屋损伤陈述",
+    "investigation_status": "部分属实",
+    "reported_concern": "举报称2023年3月施工振动导致约100—200户房屋开裂，并反映夜间施工扰民。",
+    "administrative_finding": "办理机构：昆明市西山区。办理表称试桩始于2023年7月，调查时在主体施工；夜间偶有材料进场及清洗混凝土车辆，存在扰民噪声。已委托第三方保全周边房屋证据，影响程度未定。",
+    "reported_measurement": "no_numeric_measurement",
+    "remediation_status": "措施已要求；保全结论待出",
+    "remediation": "要求调整工序，必要夜间施工提前三天公告并备案；督促6月30日前出具保全结论。",
+    "closure_status": "未办结",
+    "unresolved": "举报所述3月与调查所述7月时间不一致；未取得振动/噪声实测或鉴定，不能确认房损数量及因果。；日期口径：受理编号日期推读；非独立核实的首次投诉日期",
+    "locator": "第37项 [受理编号省略]",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:002",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:002"
+    ],
+    "title": "福州市不动产交易登记中心数据机房",
+    "region": "福建 / 福州",
+    "year": "",
+    "category": "空调设备噪声",
+    "investigation_status": "unknown",
+    "reported_concern": "举报称反复投诉，曾测得超标且未处罚。",
+    "administrative_finding": "办理机构：福州市鼓楼生态环境局。现场检查确认两台保障数据机房的空调外机曾影响周边居民；整改后昼夜噪声检测结论达标。",
+    "reported_measurement": "reported_result_only",
+    "remediation_status": "已整改（机关记载）",
+    "remediation": "2022-08-10完成整改；要求定期维护。",
+    "closure_status": "unknown",
+    "unresolved": "未列属实分类或办结字段；未取得早期超标报告、处罚决定或整改后原始报告数值。；日期口径：投诉日期未明确列示",
+    "locator": "第1项；检测报告 HSHJ205832208",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:003",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:003"
+    ],
+    "title": "华为云华东芜湖数据中心职教园地块一期",
+    "region": "安徽 / 芜湖",
+    "year": "",
+    "category": "施工扬尘",
+    "investigation_status": "属实",
+    "reported_concern": "举报称在建产业园和附近两家混凝土企业扬尘影响居民。",
+    "administrative_finding": "办理机构：芜湖市生态环境局公开；弋江区住交局办理。现场发现该一期工地扬尘防治措施未全部落实，工地及周边道路存在扬尘；两家搅拌站亦有道路及运输车辆带尘问题。",
+    "reported_measurement": "no_numeric_measurement",
+    "remediation_status": "已约谈；持续整改要求",
+    "remediation": "区住交局约谈三家公司，要求落实工地扬尘防控及搅拌站清洁；继续巡查。",
+    "closure_status": "否",
+    "unresolved": "表格分类为属实，调查正文写基本属实；未取得颗粒物监测，不能将区域全部扬尘归因于数据中心。；日期口径：2024-04-30为交办日，首次投诉日未知",
+    "locator": "第二十三批第4号；截至2024-05-06",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:004",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:005",
+      "WP10:AC:C02:DOC:004"
+    ],
+    "title": "深圳市大数据资源管理中心梅林数据中心",
+    "region": "广东 / 深圳",
+    "year": "2021",
+    "category": "运行噪声;扩建选址争议",
+    "investigation_status": "基本属实；另一件属实",
+    "reported_concern": "举报称持续运行的空调产生噪声，扩建距离居民楼过近；陈述曾多次反映、检测窗边噪声及健康担忧。",
+    "administrative_finding": "办理机构：深圳市福田区政府及生态环境等部门。两件办理表均称场界或噪声检测达标，确认机房持续制冷及居民诉求；第二件调查描述扩建距离与举报所称不同。",
+    "reported_measurement": "reported_result_only",
+    "remediation_status": "部分措施已实施；后续降噪待核",
+    "remediation": "已进行设备维护、迁移部分外机及更换配件；协调会提出消声罩、隔振及在线监控要求。",
+    "closure_status": "已办结（第17项）；阶段性办结（第3项）",
+    "unresolved": "同一机房同一时期合并；两件状态不得归并为整个问题最终解决；3月检测日期分别为26日和29日，未取得报告；健康因果未核。；日期口径：受理编号日期推读；非独立核实的首次投诉日期",
+    "locator": "电子页7，第17项 [受理编号省略]；电子页2，第3项 [受理编号省略]",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:005",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:006",
+      "WP10:AC:C02:DOC:007"
+    ],
+    "title": "中国电信上海分公司北艾IDC机房",
+    "region": "上海",
+    "year": "2024",
+    "category": "运营噪声",
+    "investigation_status": "部分属实",
+    "reported_concern": "举报称机房大功率设备运行影响附近居民休息。",
+    "administrative_finding": "办理机构：浦东新区北蔡镇综合行政执法队。机关记载企业及行政委托检测达标，并列入户测量结果；后续调查见隔板完好，仍无法检查楼内。",
+    "reported_measurement": "numeric_reported",
+    "remediation_status": "已安装隔板；长期管理要求",
+    "remediation": "已安装隔音板；后续记录督促加强运行管理、与居民沟通。",
+    "closure_status": "已办结（后续第26项）；此前阶段性办结",
+    "unresolved": "检测报告题名含北京，与上海地点不一致，需取原件；入户读数非独立复核，不能证明长期无影响；楼内设备未核。；日期口径：受理编号日期推读；非独立核实的首次投诉日期",
+    "locator": "电子页17，第43项 [受理编号省略]；电子页17，第43项 [受理编号省略]；后续见 DOC:007（claims/admin表）；电子页8，第26项 [受理编号省略]；日期据URL路径",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:006",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:008",
+      "WP10:AC:C02:DOC:009"
+    ],
+    "title": "辽宁省政府数据中心",
+    "region": "辽宁 / 沈阳",
+    "year": "2021",
+    "category": "空调噪声",
+    "investigation_status": "基本属实",
+    "reported_concern": "举报反映持续空调运行影响休息，曾通过热线及环保部门反映。",
+    "administrative_finding": "办理机构：沈阳市皇姑生态环境分局。4月7日调查记录25台空调设备。报纸截图载厂界夜间53.2 dB超过45 dB标准，昼间53.2 dB符合55 dB标准；2019年曾整改。",
+    "reported_measurement": "numeric_reported",
+    "remediation_status": "已下达限期整改；完成未核",
+    "remediation": "4月8日下达限期整改决定，要求中国联通辽宁省分公司30日内完成降噪整改并监测/提交验收报告；跟踪检查。",
+    "closure_status": "阶段办结",
+    "unresolved": "网页自动提取误将昼间写作超标；以报纸截图为准，与省厅索引一致。未取得检测原件及后续验收。；日期口径：受理编号日期推读；非独立核实的首次投诉日期",
+    "locator": "电子页1，报纸第6版，第11项 [受理编号省略]；表日期2021-04-13；检索索引指向电子页6；沈阳数据中心条目",
+    "scope": "data_center_or_government_server_room"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:007",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:010"
+    ],
+    "title": "中国移动大同分公司全市移动网络主机房",
+    "region": "山西 / 大同",
+    "year": "2025",
+    "category": "冷却设备噪声",
+    "investigation_status": "基本属实",
+    "reported_concern": "举报将对象描述为移动基站，反映通风设备持续噪声。",
+    "administrative_finding": "办理机构：大同市人民政府；平城区相关部门。调查将声源识别为全市移动网络主机房的专用冷却机，现场确认运行有噪声；重复举报后再核查。",
+    "reported_measurement": "no_numeric_measurement",
+    "remediation_status": "已有降噪设备；监测待做",
+    "remediation": "记载发电机降噪箱、空调风机替换；企业拟开展噪声监测，视结果继续整改。",
+    "closure_status": "阶段性办结",
+    "unresolved": "通信网络主机房边界对象，不能认定为商业IDC或普通基站；未得监测结果。；日期口径：受理编号日期推读；非独立核实的首次投诉日期",
+    "locator": "第3项 [受理编号省略]；2025-06-28交办",
+    "scope": "telecom_core_room_boundary"
+  },
+  {
+    "id": "WP10:AC:C02:CONCERN:008",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C02:DOC:011"
+    ],
+    "title": "福建电信东南信息园数据中心配套输变电建设工程",
+    "region": "福建 / 福州",
+    "year": "2022",
+    "category": "施工噪声",
+    "investigation_status": "unknown",
+    "reported_concern": "热线转办记录反映配套工程施工噪声扰民。",
+    "administrative_finding": "办理机构：福州市长乐生态环境局。未取得调查结果",
+    "reported_measurement": "no_numeric_measurement",
+    "remediation_status": "unknown",
+    "remediation": "表中仅标已处理。",
+    "closure_status": "已处理（非明确办结）",
+    "unresolved": "仅办理简表，无调查、监测或具体整改；配套设施不计作数据中心本体，不纳入完整办理案例数。；日期口径：表列投诉日期",
+    "locator": "第8项，2022-10-09",
+    "scope": "supporting_infrastructure_pending"
+  }
+]

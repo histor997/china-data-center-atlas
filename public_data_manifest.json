@@ -1,0 +1,622 @@
+{
+  "mode": "staging",
+  "version": "1.0.0",
+  "date": "2026-12-12",
+  "sha256": {
+    "admin.geojson": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
+    "atlas.json": "8c57e82104c6085bd488aed35bed1f598636c27ecc53be7c64bce453acb01413",
+    "content/clusters/CQ.md": "cd33b5d602d1fae9b596d7ce57bf6bd384438e2dab579876aacc54985c5ab6de",
+    "content/clusters/GA.md": "4b1bb0026eb9552b1072b7bd83c1e8c9572b73373f0941edc4bb3433e6ded017",
+    "content/clusters/HL.md": "0aa88f98205d6ebf0cfa90c7ac0f1f97514643af1eae9be7f847b9b32b63328c",
+    "content/clusters/QY.md": "ed706fee16916e459addea0dc17be33b5cc9f68f91d568e4f2b0b1567cb79516",
+    "content/clusters/SG.md": "ceff1d82c553468be40f7772445817e94473b2026d35b0e0a7b44876de66f8b0",
+    "content/clusters/TF.md": "2b9490233ff50013b1aea280574916de02e719fb69bb47d97111ff7a95653245",
+    "content/clusters/WH.md": "d75b795e8325dd171825e8c36332cd8f9e6efe4ab185b591ee27f94003210aea",
+    "content/clusters/YRD.md": "d4edf5736a079671b7ab012d376da850b62cb63dbaefbdc55374df22f3325ad1",
+    "content/clusters/ZJK.md": "da47ea7a6300a0de11da7d59c7c8a0f3898477695a3c81aeb2a796477d447af9",
+    "content/clusters/ZW.md": "114ebd98c9de942941331b02000bb70c3b5a1cae0a3ff8fdac19f1f9db2487ad",
+    "content/themes/capital.md": "68a32d88481789651b4b2dadc605d4e2467d3efcf8ed95995a470003638de4f5",
+    "content/themes/energy.md": "36ce2e628c47696652586187ab3d3908d5ad13a01b1de6759f7424d7f0356d0f",
+    "content/themes/geography.md": "882efdc2136e7cac5066d6bdf3116810c4f16b508dee0a64e12f766d46079a1a",
+    "content/themes/measurement.md": "c4989abfcba6bd04902cb7b8c56be1d7caaeee7990f490913bfbdf3c809384b4",
+    "content/themes/policy.md": "55cdae200669c9fc41f7e3b93a4c7e93d0ee972f7dd63f31322e738812fb6f18",
+    "content/themes/water.md": "82759075b7da26697d28a7d07b15c488157d1114a0bc678b32520cc6f535a7aa",
+    "content_manifest.json": "d008784941c4d5424181012fd64f0a21d0869947e314347a9cd994d35bf72892",
+    "extensions/concerns.json": "f6ed05646f5cf8352d39fec6e333c9df7bcf644a26c360a9b9c3104323c52bd2",
+    "extensions/contested_evidence.json": "dcd30408c49f300ff961d1dbf7a6142fbc7c952b1f4f70015b0762ee3218f308",
+    "extensions/extensions_manifest.json": "8d6598c4a7fdec70bb874e20c98c791650a1519017fbc5844bbb280232b24f41",
+    "extensions/society_articles.json": "7c2e10491e43b93a30afd3b657cca81b2a1ee977517f12eacd0a56d62eacaf92",
+    "extensions/source_survival.json": "96a63d0f5286eed7d50d400dea7b427ca76d9e88f14269cedc3f7db6853a6c32",
+    "notes.json": "3fa641e3fa00835b61cc2f947ad2ce3e6d460d80ed1a5c9b475abb7afbaafb8a",
+    "research_content.json": "06aa56bcf409250c27a80148cbc00c0c67b7822d918bf8ae83efab54c17295e7"
+  },
+  "rows": {
+    "projects": 343,
+    "admins": 81,
+    "clusters": 10,
+    "organizations": 51,
+    "relations": 66,
+    "facts": 344,
+    "documents": 265,
+    "events": 291,
+    "policies": 8,
+    "dossiers": 10,
+    "themes": 6,
+    "analyses": 8,
+    "media": 0,
+    "social": 0,
+    "coverage": 10
+  },
+  "status": "candidate",
+  "product": "v0.1.0",
+  "geometry": "disabled",
+  "thematic_layer": "DataV 100000_full",
+  "layer_hash": "99adfeded5223848bbe37a0a12f8023e11ee12161c7800521c27db42fdeac275",
+  "anchors": {
+    "geography": {
+      "6": {
+        "id": "geography:p001",
+        "documents": [
+          "WP10AC:DOC-P02",
+          "NDRC-88"
+        ],
+        "facts": [
+          "WP10:BD:C:LA_POLICY"
+        ],
+        "analyses": [
+          "F:A002",
+          "F:A003"
+        ]
+      },
+      "12": {
+        "id": "geography:p002",
+        "documents": [
+          "WP09C:CY:D03",
+          "WP09C:CY:D04",
+          "WP10:BD:D:LA_INTENT",
+          "WP10:BD:D:LA_VOTE",
+          "WP10:BD:D:LA_CHANGE",
+          "WP10:BD:D:LA_LAND",
+          "NDRC-88"
+        ],
+        "facts": [
+          "WP10:BD:C:LA_POLICY"
+        ],
+        "analyses": []
+      },
+      "18": {
+        "id": "geography:p003",
+        "documents": [
+          "WP09D:R04:D02",
+          "WP10:BD:D:WH_GUIDE",
+          "WP09A:R03:D04",
+          "NDRC-1843",
+          "NDRC-88",
+          "NDRC-211"
+        ],
+        "facts": [
+          "WP09D:R04:C005",
+          "WP09D:R04:C006",
+          "WP09D:R04:C009",
+          "WP10:BD:C:WH_GUIDE",
+          "WP09A:R03:C024",
+          "WP09A:R03:C025",
+          "WP09A:R03:C026"
+        ],
+        "analyses": [
+          "F:A002",
+          "F:A003"
+        ]
+      },
+      "24": {
+        "id": "geography:p004",
+        "documents": [
+          "WP10:BD:D:CIB_EIA",
+          "WP10:AC:C03:D:09",
+          "WP10AC:DOC-M08"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "30": {
+        "id": "geography:p005",
+        "documents": [
+          "WP09D:R04:D15",
+          "WP09C:CY:D09",
+          "WP10:BD:D:CQ_SUB_NOTICE"
+        ],
+        "facts": [
+          "WP09D:R04:C064",
+          "WP09D:R04:C065"
+        ],
+        "analyses": [
+          "F:A004"
+        ]
+      },
+      "36": {
+        "id": "geography:p006",
+        "documents": [
+          "WP10:AC:C01:DOC-12",
+          "WP10:AC:C01:DOC-13",
+          "WP10:AC:C01:DOC-15",
+          "WP10:AC:C01:DOC-14",
+          "WP09A:R03:D01"
+        ],
+        "facts": [
+          "WP09A:R03:C009",
+          "WP09A:R03:C010",
+          "WP09A:R03:C011",
+          "WP09A:R03:C012"
+        ],
+        "analyses": []
+      }
+    },
+    "water": {
+      "6": {
+        "id": "water:p001",
+        "documents": [],
+        "facts": [],
+        "analyses": []
+      },
+      "10": {
+        "id": "water:p002",
+        "documents": [
+          "WP10:AC:C01:DOC-01",
+          "WP10:AC:C01:DOC-03",
+          "WP10:AC:C01:DOC-02",
+          "WP10:AC:C01:DOC-10",
+          "WP10:AC:C01:DOC-04",
+          "WP10:AC:C01:DOC-06",
+          "WP10:AC:C01:DOC-07",
+          "WP10:AC:C01:DOC-08"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "16": {
+        "id": "water:p003",
+        "documents": [
+          "WP09B:R02:D01",
+          "WP10:BD:D:NX_FIX",
+          "WP09A:R03:D10"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "22": {
+        "id": "water:p004",
+        "documents": [
+          "WP09E:R05:D03",
+          "WP09E:R05:D04",
+          "WP10:BD:D:IC_AWS"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "28": {
+        "id": "water:p005",
+        "documents": [
+          "WP10:BD:D:CIB_EIA",
+          "WP09C:CY:D02",
+          "WP09C:CY:D08"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "34": {
+        "id": "water:p006",
+        "documents": [
+          "WP10AC:DOC-P17",
+          "WP10:AC:C01:DOC-08"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "40": {
+        "id": "water:p007",
+        "documents": [
+          "WP10:AC:C01:DOC-06",
+          "WP10:AC:C01:DOC-08"
+        ],
+        "facts": [],
+        "analyses": []
+      }
+    },
+    "energy": {
+      "6": {
+        "id": "energy:p001",
+        "documents": [],
+        "facts": [],
+        "analyses": [
+          "F:A012"
+        ]
+      },
+      "10": {
+        "id": "energy:p002",
+        "documents": [
+          "WP09B:R02:D05",
+          "WP09B:R02:D09",
+          "WP09B:R02:D11",
+          "WP09B:R02:D10",
+          "WP10:BD:D:QY_MONITOR"
+        ],
+        "facts": [
+          "WP10:BD:C:QY_MONITOR"
+        ],
+        "analyses": []
+      },
+      "16": {
+        "id": "energy:p003",
+        "documents": [
+          "WP09A:R03:D08",
+          "WP09A:R03:D09",
+          "WP09A:R03:D06",
+          "WP10AC:DOC-P19",
+          "WP10AC:DOC-P21",
+          "WP10AC:DOC-P22"
+        ],
+        "facts": [
+          "WP09A:R03:C031",
+          "WP09A:R03:C033",
+          "WP09A:R03:C034",
+          "WP09A:R03:C035"
+        ],
+        "analyses": [
+          "F:A012"
+        ]
+      },
+      "22": {
+        "id": "energy:p004",
+        "documents": [
+          "WP10:BD:D:A18_FUND",
+          "WP09D:R04:D13",
+          "WP09E:R05:D08",
+          "WP09E:R05:D12"
+        ],
+        "facts": [
+          "WP10:BD:C:A18_POWER",
+          "WP10:BD:C:A18_PUE"
+        ],
+        "analyses": []
+      },
+      "28": {
+        "id": "energy:p005",
+        "documents": [
+          "WP10:BD:D:ZJK_JUN",
+          "WP10:BD:D:ZJK_SEP",
+          "WP10:BD:D:ZJK_GRID"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "34": {
+        "id": "energy:p006",
+        "documents": [
+          "WP10:BD:D:WH_GUIDE",
+          "WP10:BD:D:QY_MONITOR",
+          "WP09D:R04:D11",
+          "WP10AC:DOC-P13",
+          "WP10AC:DOC-P19",
+          "WP10AC:DOC-P20",
+          "WP10AC:DOC-P22"
+        ],
+        "facts": [
+          "WP10:BD:C:WH_GUIDE",
+          "WP10:BD:C:QY_MONITOR"
+        ],
+        "analyses": []
+      }
+    },
+    "capital": {
+      "6": {
+        "id": "capital:p001",
+        "documents": [
+          "WP10:AC:C01:DOC-06"
+        ],
+        "facts": [],
+        "analyses": [
+          "F:A015",
+          "F:A017"
+        ]
+      },
+      "12": {
+        "id": "capital:p002",
+        "documents": [
+          "WP09A:R03:D05",
+          "WP10:BD:D:HL_22",
+          "WP10:BD:D:HL_25",
+          "WP10:BD:D:HL_23"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "18": {
+        "id": "capital:p003",
+        "documents": [
+          "WP09D:R04:D17",
+          "WP09B:R02:D09",
+          "WP09A:R03:D01"
+        ],
+        "facts": [
+          "WP09D:R04:C037",
+          "WP09A:R03:C001",
+          "WP09A:R03:C002",
+          "WP09A:R03:C009",
+          "WP09A:R03:C010",
+          "WP09A:R03:C011",
+          "WP09A:R03:C012"
+        ],
+        "analyses": [
+          "F:A015",
+          "F:A017"
+        ]
+      },
+      "24": {
+        "id": "capital:p004",
+        "documents": [
+          "WP10:AC:C03:D:01",
+          "WP10:AC:C03:D:02",
+          "WP10AC:DOC-M02",
+          "WP10:AC:C03:D:03",
+          "WP10AC:DOC-M07",
+          "WP10:AC:C01:DOC-06",
+          "WP10:AC:C03:D:05",
+          "WP10:AC:C03:D:06",
+          "WP10:AC:C03:D:08",
+          "WP10AC:DOC-M01"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "30": {
+        "id": "capital:p005",
+        "documents": [
+          "WP10:AC:C03:D:07",
+          "WP10AC:DOC-M01",
+          "WP10AC:DOC-M08",
+          "WP10:AC:C01:DOC-06"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "36": {
+        "id": "capital:p006",
+        "documents": [
+          "WP10:AC:C03:D:09",
+          "WP10:AC:C03:D:10",
+          "WP10AC:DOC-M08",
+          "WP10:AC:C01:DOC-06"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "42": {
+        "id": "capital:p007",
+        "documents": [
+          "WP10AC:DOC-M01",
+          "WP10:AC:C01:DOC-06",
+          "WP10AC:DOC-M08",
+          "WP10:AC:C03:D:05"
+        ],
+        "facts": [],
+        "analyses": []
+      }
+    },
+    "policy": {
+      "6": {
+        "id": "policy:p001",
+        "documents": [
+          "WP10AC:DOC-P01",
+          "WP10AC:DOC-P02",
+          "WP10AC:DOC-P11"
+        ],
+        "facts": [],
+        "analyses": [
+          "F:A019",
+          "F:A020"
+        ]
+      },
+      "12": {
+        "id": "policy:p002",
+        "documents": [
+          "WP09D:R04:D02",
+          "WP09D:R04:D03",
+          "WP10:BD:D:WH_GUIDE",
+          "WP09D:R04:D18"
+        ],
+        "facts": [
+          "WP09D:R04:C005",
+          "WP09D:R04:C008",
+          "WP09D:R04:C010",
+          "WP10:BD:C:WH_GUIDE",
+          "WP09D:R04:C039",
+          "WP09D:R04:C040",
+          "WP09D:R04:C041"
+        ],
+        "analyses": [
+          "F:A002",
+          "F:A019"
+        ]
+      },
+      "18": {
+        "id": "policy:p003",
+        "documents": [
+          "WP09E:R05:D14",
+          "WP09E:R05:D15",
+          "WP09E:R05:D16"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "24": {
+        "id": "policy:p004",
+        "documents": [
+          "WP09C:CY:D03",
+          "WP10:BD:D:LA_VOTE",
+          "WP10:BD:D:LA_CHANGE",
+          "NDRC-88",
+          "WP09B:R02:D06",
+          "WP09B:R02:D07",
+          "WP10AC:DOC-P14",
+          "WP10AC:DOC-P15"
+        ],
+        "facts": [
+          "WP10:BD:C:LA_POLICY",
+          "WP09B:R02:C025",
+          "WP09B:R02:C026",
+          "WP09B:R02:C027",
+          "WP09B:R02:C028",
+          "WP09B:R02:C029"
+        ],
+        "analyses": [
+          "F:A020"
+        ]
+      },
+      "30": {
+        "id": "policy:p005",
+        "documents": [
+          "WP10:AC:C02:DOC:001",
+          "WP10:AC:C02:DOC:002",
+          "WP10:AC:C02:DOC:003",
+          "WP10:AC:C02:DOC:005",
+          "WP10:AC:C02:DOC:006",
+          "WP10:AC:C02:DOC:008",
+          "WP10AC:DOC-P18"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "36": {
+        "id": "policy:p006",
+        "documents": [
+          "WP10:BD:D:WH_GUIDE",
+          "WP10:AC:C02:DOC:003"
+        ],
+        "facts": [
+          "WP10:BD:C:WH_GUIDE"
+        ],
+        "analyses": [
+          "F:A019",
+          "F:A020"
+        ]
+      },
+      "42": {
+        "id": "policy:p007",
+        "documents": [
+          "WP10AC:DOC-P16",
+          "WP10AC:DOC-P17",
+          "WP10AC:DOC-P18",
+          "WP10AC:DOC-P19",
+          "WP10AC:DOC-P22",
+          "WP09D:R04:D05",
+          "WP10:BD:D:NX_FIX",
+          "WP10:BD:D:CIB_EIA"
+        ],
+        "facts": [],
+        "analyses": []
+      }
+    },
+    "measurement": {
+      "6": {
+        "id": "measurement:p001",
+        "documents": [],
+        "facts": [],
+        "analyses": []
+      },
+      "10": {
+        "id": "measurement:p002",
+        "documents": [
+          "WP09D:R04:D16",
+          "WP09D:R04:D11",
+          "WP09B:R02:D08",
+          "WP10:BD:D:QY_MONITOR",
+          "WP10:BD:D:A18_FUND",
+          "WP10:BD:D:CQ_SUB_EIA"
+        ],
+        "facts": [
+          "WP10:BD:C:QY_MONITOR",
+          "WP10:BD:C:A18_POWER",
+          "WP10:BD:C:A18_PUE"
+        ],
+        "analyses": []
+      },
+      "16": {
+        "id": "measurement:p003",
+        "documents": [
+          "WP09D:R04:D05",
+          "WP10:BD:D:WH_EIA"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "22": {
+        "id": "measurement:p004",
+        "documents": [
+          "WP10:BD:D:CIB_EIA",
+          "WP10:BD:D:IC_AWS"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "28": {
+        "id": "measurement:p005",
+        "documents": [
+          "WP10:AC:C03:D:01",
+          "WP10:AC:C03:D:02",
+          "WP10AC:DOC-M02",
+          "WP10:AC:C01:DOC-06",
+          "WP10:AC:C02:DOC:008",
+          "WP10:AC:C02:DOC:009",
+          "WP10:AC:C01:DOC-07"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "34": {
+        "id": "measurement:p006",
+        "documents": [
+          "WP10:AC:C01:DOC-01",
+          "WP10:AC:C01:DOC-03",
+          "WP10:AC:C01:DOC-04",
+          "WP10:AC:C02:DOC:001",
+          "WP10:AC:C02:DOC:011"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "40": {
+        "id": "measurement:p007",
+        "documents": [
+          "WP10AC:DOC-M01",
+          "WP10:AC:C02:DOC:003",
+          "WP10:AC:C01:DOC-01"
+        ],
+        "facts": [],
+        "analyses": []
+      },
+      "46": {
+        "id": "measurement:p008",
+        "documents": [
+          "WP09D:R04:D05",
+          "WP10:BD:D:HL_23",
+          "WP10:AC:C03:D:03",
+          "WP10AC:DOC-M07",
+          "WP10AC:DOC-M08"
+        ],
+        "facts": [],
+        "analyses": []
+      }
+    }
+  },
+  "validation": "passed",
+  "input_version": "1.0.0",
+  "content_count": 16,
+  "extension_counts": {
+    "concerns": 8,
+    "contested_evidence": 2,
+    "source_survival": 18,
+    "society_articles": 7
+  },
+  "missing_optional": [],
+  "coverage_mismatch": []
+}

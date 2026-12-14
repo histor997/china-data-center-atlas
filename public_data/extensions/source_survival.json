@@ -1,0 +1,368 @@
+[
+  {
+    "id": "WP10:AC:C01:SRC-01",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-01"
+    ],
+    "title": "在乌兰察布，89个数据中心跟羊抢水喝",
+    "document_id": "WP10:AC:C01:DOC-01",
+    "states": [
+      "original_inaccessible",
+      "removal_reported",
+      "removal_cause_unverified",
+      "excerpt_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:9f09103d0209",
+    "independence_note": "作者和确切首发日未核；未恢复全文；不能认定删稿原因；非完整转载；无作者或首发日；论述是情景推演而非已发生的居民经历",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "通讯作者称文章已删除；本轮原始URL访问失败；removal_reported",
+    "checked_at": "2026-12-11",
+    "original_url": "https://mp.weixin.qq.com/s/eoyg8ebg_z79aJ4oSbCjTQ?scene=334",
+    "alternate_urls": [
+      "https://niraya666.github.io/monthly/2026-08-monthly/"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-02",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-02"
+    ],
+    "title": "下午察：算力狂飙，加剧西部用水紧张？",
+    "document_id": "WP10:AC:C01:DOC-02",
+    "states": [
+      "original_accessible",
+      "secondary_reference"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:c9ab5dd79dc8",
+    "independence_note": "订户限制；转述非实测；不独立证实原文数据；仅开放部分正文。；索引显示同一联合早报文章；打开失败",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www.zaobao.com.sg/news/china/story20260821-9555545",
+    "alternate_urls": [
+      "https://www.zaochenbao.com/news/china/202608/2179301.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-04",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-04"
+    ],
+    "title": "碎篇 // Suipian // Fragments",
+    "document_id": "WP10:AC:C01:DOC-04",
+    "states": [
+      "original_accessible"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:c8c8fff1c912",
+    "independence_note": "删除为作者报告，未见平台通知或删除原因；传播规模未量化",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://suipian.substack.com/p/suipian-fragments-0b3",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-05",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-05"
+    ],
+    "title": "在乌兰察布，89个数据中心跟羊抢水喝",
+    "document_id": "WP10:AC:C01:DOC-05",
+    "states": [
+      "original_accessible"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:65d785edbeda",
+    "independence_note": "同题不代表同一原文；明确据星岛；非着陆全文",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://m.gelonghui.com/live/2620348",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-06",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-06"
+    ],
+    "title": "世界算力竞逐，内蒙古何以崛起？",
+    "document_id": "WP10:AC:C01:DOC-06",
+    "states": [
+      "republication_available",
+      "secondary_reference"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:241da11b5c88",
+    "independence_note": "实际年度总量与未来项目需求不同；企业水效非独立审计；原发布URL为索引；索引核对；未单独读取全文；能源局转载为核读版本",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www1.xinhuanet.com/politics/20261012/12b545dccef445a78082654e537fc998/c.html",
+    "alternate_urls": [
+      "https://nyj.nmg.gov.cn/ztzl/ztzlgx/zhxdny/202610/t20261012_2963459.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-07",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-07"
+    ],
+    "title": "从“种土豆”到“种Token”（深度观察）",
+    "document_id": "WP10:AC:C01:DOC-07",
+    "states": [
+      "original_accessible",
+      "secondary_reference"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:b57bb380503d",
+    "independence_note": "与新华社共享陈述主体，不能作为完全独立的复核；直接打开失败；人民日报纸版可读",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://paper.people.com.cn/rmrb/pc/content/202610/26/content_30187603.html",
+    "alternate_urls": [
+      "https://sc.people.com.cn/n2/2026/1026/c345167-41732208.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-08",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-08"
+    ],
+    "title": "AI越来越“渴”？是时候算算水账了",
+    "document_id": "WP10:AC:C01:DOC-08",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:529eebc7f387",
+    "independence_note": "需水期间原摘录未明确；未见分项目测算或供水工程完成证据",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://www.c-water.com.cn/detail.aspx?id=51707&itemid=1"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-09",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-09"
+    ],
+    "title": "89个数据中心进驻乌兰察布 耗水惊人恐加剧水荒",
+    "document_id": "WP10:AC:C01:DOC-09",
+    "states": [
+      "secondary_reference"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:65d785edbeda",
+    "independence_note": "正文打开失败；不计作已核读报道",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www.zaobao.com.sg/news/china/story20260818-9537781?ai-allowed=1",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-10",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-10"
+    ],
+    "title": "这座五线小城，挤满了AI大厂？",
+    "document_id": "WP10:AC:C01:DOC-10",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:5fc26391321e",
+    "independence_note": "签约非投产；地貌观察非土地权属调查",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://finance.sina.cn/stock/jdts/2026-07-08/detail-inihapmx1420288.d.html?vt=4"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-11",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-11"
+    ],
+    "title": "乌兰察布为何成AI算力新枢纽？每经实探：阿里云超节点实例率先落地，算电协同未来两年或爆发",
+    "document_id": "WP10:AC:C01:DOC-11",
+    "states": [
+      "original_accessible"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:cdf602e99c34",
+    "independence_note": "未核得征地补偿或居民投诉；建设观察不代表所有园区",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www.nbd.com.cn/articles/2026-08-13/4540773.html",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-12",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-12"
+    ],
+    "title": "算力机柜“一柜难求”背后：产业链中游压力显现",
+    "document_id": "WP10:AC:C01:DOC-12",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:ab8f766c2639",
+    "independence_note": "投资方访谈和风险预测不证明具体机房已闲置",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://finance.eastmoney.com/a/202609103870408235.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-13",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-13"
+    ],
+    "title": "火电标准管机房、绿电直供算力 国家电投贵安数据中心“小而精”抢下首单",
+    "document_id": "WP10:AC:C01:DOC-13",
+    "states": [
+      "original_accessible"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:8609914bfb42",
+    "independence_note": "上架率不是GPU利用率；订单仍谈判，不能据标题认定已签",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://api3.cls.cn/share/article/2507467?app=stib&os=ios&sv=236",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-14",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-14"
+    ],
+    "title": "智算中心“满载”与“闲置”并存 冷热不均倒逼机制重构",
+    "document_id": "WP10:AC:C01:DOC-14",
+    "states": [
+      "original_accessible"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:07f1a8aaa4c9",
+    "independence_note": "非全国普查；政策闭环成效尚需追踪",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www.stcn.com/article/detail/4201678.html",
+    "alternate_urls": []
+  },
+  {
+    "id": "WP10:AC:C01:SRC-15",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-15"
+    ],
+    "title": "利用率仅三成，“沉睡”的算力如何激活",
+    "document_id": "WP10:AC:C01:DOC-15",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:6d2996ba022a",
+    "independence_note": "匿名个案不能定位到任何指定城市；机构测算并非所有设施实测",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://www.digitalchina.gov.cn/2025/xwzx/szkx/202507/t20250717_5048811.htm"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-16",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-16"
+    ],
+    "title": "通用算力相对过剩 智能算力相对短缺 中国算力市场的成长烦恼",
+    "document_id": "WP10:AC:C01:DOC-16",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:730c7adf8264",
+    "independence_note": "合同终止不等于实体建设烂尾；未逐项复核交易所原件",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://app.xinhuanet.com/news/article.html?articleId=35cb20b309f75b4906736b41ec5c4cbe"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-17",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-17"
+    ],
+    "title": "算力领域密集迎大事件 行业传递“提质”信号 算力资源是否“结构性错配”？",
+    "document_id": "WP10:AC:C01:DOC-17",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:5664d732ca6d",
+    "independence_note": "匿名省份不可归属；日期为转载页日期",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://www.nda.gov.cn/sjj/swdt/mtsy/0830/20250830233019139202988_mobile.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-18",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10:AC:C01:DOC-18"
+    ],
+    "title": "深度调研八大算力枢纽后的八点思考",
+    "document_id": "WP10:AC:C01:DOC-18",
+    "states": [
+      "republication_available"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:40af4bd119fd",
+    "independence_note": "行业研究而非独立审计；价格可持续性是风险判断；日期为转载页日期",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "not_applicable",
+    "checked_at": "2026-12-11",
+    "alternate_urls": [
+      "https://www.escn.com.cn/news/show-2338942.html"
+    ]
+  },
+  {
+    "id": "WP10:AC:C01:SRC-20",
+    "publication_status": "approved",
+    "document_ids": [
+      "WP10AC:DOC-M08"
+    ],
+    "title": "“Token之都”里的淘金客：抢时间，抓风口，在450亿投资里分一杯羹",
+    "document_id": "WP10AC:DOC-M08",
+    "states": [
+      "secondary_reference",
+      "removal_cause_unverified"
+    ],
+    "source_family_id": "WP10:AC:C04:SF:78d01621959a",
+    "independence_note": "索引命中；直开失败；不推断原文删除；Batch01已有M08",
+    "rights_note": "link_and_original_summary_only",
+    "limitation": "unverified",
+    "checked_at": "2026-12-11",
+    "original_url": "https://www.tfcaijing.com/index.php/article/page/2b7549454a525a2b44357a794c78586152336e5331773d3d",
+    "alternate_urls": [
+      "https://chinadigitaltimes.net/chinese/734404.html"
+    ]
+  }
+]
